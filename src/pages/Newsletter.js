@@ -6,7 +6,7 @@ import { Gift } from 'lucide-react';
 import { Sparkle } from 'lucide-react';
 import { Send } from 'lucide-react';
 
-function NewsLetterSection() {
+function Newsletter() {
   return (
     <div className="container__newsletter">
       <section className="hero__newsletter">
@@ -70,4 +70,4 @@ function NewsLetterSection() {
   );
 }
 
-export default NewsLetterSection;
+export default Newsletter;

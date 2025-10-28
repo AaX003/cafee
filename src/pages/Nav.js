@@ -23,17 +23,16 @@ function Nav() {
                         <Menu />
                     </button>
                 </div>
-                
-                <div 
-                    id="supple-links" 
-                    className={`supple-links ${menuOpen ? "is-open" : ""}`}
-                    aria-hidden={!menuOpen}
-                >
-                    <a href="#about">About</a>
-                    <a href="#testimonials">Testimonials</a>
-                    <a href="#newsletter">Newsletter</a>
-                </div>
             </nav>
+            <div 
+                id="supple-links" 
+                className={`supple-links ${menuOpen ? "is-open" : ""}`}
+                aria-hidden={!menuOpen}
+                >
+                <a href="#about">About</a>
+                <a href="#testimonials">Testimonials</a>
+                <a href="#newsletter">Newsletter</a>
+            </div>
         </div>
     );
 }

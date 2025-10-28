@@ -52,12 +52,13 @@ function Footer() {
                 Saturday - Sunday
                 <br />
                 8:00 AM - 9:00 PM
+                <hr />
               </figcaption>
-              <figcaption>
+              <figcaption className="daily-hour">
                 <span className="accent">
                     Happy Hour Daily
                 </span>
-                3:00 PM - 6:00 PM
+                  3:00 PM - 6:00 PM
               </figcaption>
               <figcaption>
                 Contact Us

@@ -128,6 +128,13 @@
   margin-bottom: 0.75rem;
 }
 
+.daily-hour {
+  background: rgba(239, 131, 7, 0.243);
+  border: 1px dashed rgb(217, 94, 6);
+  padding: .55rem;
+  border-radius: 10px;
+}
+
 .work-schedule-container a {
   color: #d9b07c;
   text-decoration: none;

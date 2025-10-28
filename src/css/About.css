@@ -74,7 +74,7 @@
     justify-content: center;
     place-self: center;
     height: 1px;
-    width: 50%;
+    width: 100%;
     background: var(--green);
 }
 
@@ -142,6 +142,7 @@
 
 .value__about {
     display: flex;
+    justify-content: center;
     place-self: center;
     font-size: 1.8rem;
     font-weight: 700;

@@ -1,6 +1,7 @@
 /* ========== NEWSLETTER SECTION ========== */
 .container__newsletter {
   background-color: var(--green);
+  box-shadow: inset 0px 6px 10px rgb(83, 38, 3);
   padding: 4rem 2rem;
   text-align: center;
   max-width: 2960px;
@@ -11,6 +12,7 @@
   font-size: 2.5rem;
   font-weight: 700;
   margin-bottom: 1rem;
+  color: #f5d4c3;
 }
 
 .subtitle__newsletter {
@@ -40,7 +42,7 @@
   width: 32px;
   height: 32px;
   margin-bottom: 0.5rem;
-  color: #a0522d;
+  color: #d97547;
 }
 
 /* ===== Input Field + Subscribe Button ===== */
@@ -96,7 +98,7 @@
 }
 
 .hint__newsletter .pink-text {
-  color: #351708;
+  color: #f08b58;
   font-weight: 600;
 }
 

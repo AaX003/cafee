@@ -16,20 +16,19 @@
   position: sticky;
   top: 0;
   z-index: 100;
-  width: 100vw;
+  width: 100%;
 }
 
 /* Navbar styles */
 .main-nav {
-    position: relative;
     display: flex;
     justify-content: space-between;
     align-items: center;
-    background: var(--green);
+    background: rgba(109, 59, 32, 0.17);
+    backdrop-filter: blur(10px);
     padding: 2.2rem 2rem;
     width: 100vw;
-    box-shadow: inset 0px 3px 10px rgb(84, 34, 3);
-    z-index: 999px;
+    z-index: 999;
 }
 
 /* Desktop nav links */
@@ -68,14 +67,14 @@
 /* Supplementary links dropdown */
 
 .supple-links {
-    border-top: 2px dashed white;
     position: absolute;
     left: 50%;
     top: 100%;
     transform: translateX(-50%) translateY(-6px);
     display: none;
     z-index: 99;
-    background: var(--green);
+    background: rgba(109, 59, 32, 0.17);
+    backdrop-filter: blur(20px);
     box-shadow: 0px 3px 10px rgba(83, 103, 4, 0.196);
     padding: 2.2rem 2rem;
     width: 100vw;
@@ -94,11 +93,11 @@
     justify-content: center;
     place-self: center;
     font-size: 1.3rem;
+    transition: color 0.3s;
 }
 
 .supple-links a:hover {
-    background: rgba(255, 255, 255, 0.182);
-    border-radius: 999px;
+    color: rgb(223, 120, 52);
 }
 
 .supple-links.is-open {

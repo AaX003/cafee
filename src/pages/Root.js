@@ -3,18 +3,30 @@ import About from "./About";
 import Footer from "./Footer";
 import Hero from "./Hero";
 import Nav from "./Nav";
-import NewsLetterSection from "./Newsletter";
+import Newsletter from "./Newsletter";
 import Testimonials from "./Testimonials";
 
 function Root() {
   return (
     <div className="container">
-      <Nav />
-      <Hero />
-      <About />
-      <Testimonials />
-      <NewsLetterSection />
-      <Footer />
+      <section id="nav">
+         <Nav />
+      </section>
+      <section id="hero">
+         <Hero />
+      </section>
+      <section id="about">
+        <About />
+      </section>
+     <section id="testimonials">
+        <Testimonials />
+     </section>
+     <section id="newsletter">
+        <Newsletter />
+     </section>
+      <section id="footer">
+        <Footer />
+      </section> 
     </div>
   );
 }
