@@ -1,0 +1,175 @@
+/* ========== ABOUT SECTION ========== */
+.container__about {
+  background-color: #fffef9;
+  color: #3e3e3e;
+  padding: 4rem 2rem;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* ===== HERO ABOUT BLOCK ===== */
+.hero__about {
+  max-width: 960px;
+  margin: 0 auto;
+  text-align: center;
+  position: relative;
+}
+
+.breadcrumb {
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 1rem;
+  background: #e6dbbe61;
+  border-radius: 999px;
+  display: inline-block;
+  padding: .55rem;
+  font-weight: 600;
+}
+
+.title__about {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #5c3a21;
+  margin-bottom: 1rem;
+}
+
+.subtitle__about {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  color: #6b4b3e;
+  max-width: 700px;
+  margin: 0 auto 3rem;
+}
+
+/* ===== BACKGROUND IMAGE SECTION ===== */
+.about-img-wrapper {
+  height: 400px;
+  width: 100%;
+  background-image: url('../images/about-img.jpg'); 
+  background-size: cover;
+  background-position: center;
+  border-radius: 16px;
+  margin: 2rem 0;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+}
+
+/* ===== SUBSECTION AFTER IMAGE ===== */
+.heading__about {
+  font-size: 2rem;
+  margin-top: 2rem;
+  color: #5c3a21;
+}
+
+.subheading__about {
+  font-size: 1rem;
+  line-height: 1.8;
+  color: #4f4035;
+  max-width: 800px;
+  margin: 1.5rem auto 3rem;
+}
+
+/* ===== DECORATIVE DIVIDER ==== */
+.decorative-divider {
+    display: flex;
+    justify-content: center;
+    place-self: center;
+    height: 1px;
+    width: 50%;
+    background: var(--green);
+}
+
+/* ===== SHOWCASE FEATURES ===== */
+.showcase__about {
+  padding: 4rem 2rem;
+  border-radius: 16px;
+  margin-top: 4rem;
+}
+
+.about-display {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 2rem;
+  margin-bottom: 4rem;
+}
+
+.about-card {
+    background-color: #fff;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+.about-card:hover {
+  transform: translateY(-5px);
+}
+
+.about-icon svg {
+  color: var(--green);
+  width: 32px;
+  height: 32px;
+  margin-bottom: 1rem;
+}
+
+.about-title {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #5c3a21;
+  margin-bottom: 0.5rem;
+}
+
+.about-desc {
+  font-size: 0.95rem;
+  color: #4a3b2e;
+}
+
+/* ===== STATS LIST ===== */
+.stats__about {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    gap: 2rem;
+}
+
+.stat__about {
+    background: rgba(245, 222, 179, 0.272);
+    padding: .55rem 2.2rem;
+    border: 1px dashed saddlebrown;
+    border-radius: 30px;
+}
+
+.value__about {
+    display: flex;
+    place-self: center;
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #5c3a21;
+}
+
+.text__about {
+  font-size: 0.85rem;
+  color: var(--green);
+  font-weight: 600;
+}
+
+/* ===== Responsive Tweaks ===== */
+@media (max-width: 768px) {
+  .title__about {
+    font-size: 2rem;
+  }
+
+  .heading__about {
+    font-size: 1.5rem;
+  }
+
+  .about-display {
+    grid-template-columns: 1fr;
+  }
+
+  .stats__about {
+    flex-direction: column;
+    align-items: center;
+  }
+}
